@@ -1,0 +1,195 @@
+head{
+
+    background-color: red,yellow,green; 
+}
+
+nav{
+    position: absolute;
+    top: 150px
+    right: 0px
+}
+nav li{
+    display: inline;
+    margin: 0 0 0 15px;
+    }
+    
+    
+    nav a{
+    text-decoration: none;
+    }
+    
+    .caixa{
+        position: relative;
+        width: 1480px;
+        margin: 0 auto;
+        height: 200px;
+       
+    }
+    h1{
+        font-size:50px;
+    }
+    h1 img{
+        width:450px;
+        position: absolute;
+        top: -10px;
+        left: -180px;
+    }
+    h2 {
+        font-size:25px;
+    }
+    .servicos {
+        width: 1480px;
+        margin: 0 auto;
+        padding: 50px 0;
+    }
+    .servicos li {
+        display: inline-block;
+        text-align: center;
+        width: 33%;
+        vertical-align: top;
+        margin: 0;
+        padding: 30px 20px;
+        box-sizing: border-box;
+        border: 2px solid rgb(252, 251, 251);
+        border-radius: 15px;
+    }
+    .servicos img {
+        width: 400px;
+    }
+    .servicos h2 {
+        font-size: 30px;
+        font-weight: bold;
+    }
+    .descricao {
+        font-size:20px;
+    }
+    .preco {
+        font-size: 22px;
+        font-weight: bold;
+        margin-top: 10px;
+    }
+    nav a:hover{
+        color:rgb(253, 252, 252);
+        text-decoration: underline;
+    }
+    .servicos li:hover {
+        border-color: rgb(255, 0, 0);
+    }
+    .servicos li:active {
+        border-color: rgb(218, 32, 32);
+    }
+    nav a:active {
+        color: aqua;
+    }
+    .servicos li:hover h2 {
+        font-size: 34px;
+    }
+    footer {
+        text-align: center;
+        background-color: rgb(0, 0, 0);
+        padding:150px 0;
+    }
+    footer img {
+        width: 150px;
+    }
+    .copyright {
+        color: white;
+        font-size: 15px;
+        margin: 20px 0 0;
+    }
+    body {
+        background-color: rgb(255, 255, 255);
+    }
+    main {
+        width:1480px;
+        margin:0 auto;
+    }
+    form {
+        margin:40px 0;
+    }
+    form label, form p{
+        display: block;
+        font-size: 20px;
+        margin:0 0 10px;
+    }
+    .imput-padrao{
+        display: block;
+        margin:0 0 20px;
+        padding: 5px 25px;
+        width:40%;
+    }
+    .checkbox {
+        margin: 20px 0;
+    }
+    .enviar {
+        width: 40%;
+        padding: 15px 0;
+        background-color: rgb(3, 3, 3);
+        color:white;
+        font-weight: bold;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+        transition: 1s all;
+        cursor:pointer;
+    
+    }
+    .enviar:hover {
+        background-color: black;
+        transform:scale(1.2);
+        animation: rotate 3s linear infinite;
+    }
+     @keyframes rotate {
+            0%{
+                transform: rotate(0deg);
+                border-style: solid;
+                border-color: rgb(247, 0, 0);
+    
+            }
+            25%{
+                transform: rotate(10deg);
+                border-style: solid;
+                border-color: rgb(0, 255, 0);
+    
+            }
+            50%{
+                transform: rotate(0deg);
+                border-style: solid;
+                border-color: rgb(4, 0, 255);
+    
+            }
+            75%{
+                transform: rotate(-10deg);
+                border-style: solid;
+                border-color: rgb(255, 0, 234);
+    
+            }
+            100%{
+                transform: rotate(0deg);
+                border-style: solid;
+                border-color: rgb(255, 238, 0);
+    
+            }
+        }
+    .imagem p{
+    color: rgb(255, 0, 0);
+    }
+    .mapa h2{
+    font-size: 30px;
+    color: rgb(252, 252, 252);
+    }
+    .mapa iframe{
+        box-sizing: border-box;
+        border: 5px solid rgb(255, 255, 255);
+        border-radius: 20px;
+       
+    }
+    .mapa p{
+        font-size: 20px;
+    }
+    nav a {color:rgb(0, 0, 0)}
+    body {background-color: black;}
+    .mapa p {color: rgb(255, 255, 255);}
+    .servicos p {color: aliceblue;}
+    .servicos h2 {color: rgb(255, 255, 255);}
+    form {color:rgb(253, 253, 253)}
